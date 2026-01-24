@@ -1,38 +1,85 @@
-.App {
-  text-align: center;
+section.hero-section {
+  padding-top: 100px; 
+  min-height: 100vh;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.card:hover .rounded-circle{
+  color: white !important;
+  background-color: rgb(84, 164, 218) !important;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.card{
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+}
+.hover:hover{
+  color: white !important;
+  background-color: blue !important;
+  transition: 0.3s ease-in;
+  :hover h3 {
+    color: white !important;
+  }
+   :hover h4 {
+    color: white !important;
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+
+.carousel-indicators button {
+  width: 15px !important;       
+  height: 15px !important;
+  border-radius: 50% !important;
+  background-color: blue !important;  
+  border: 1px solid white !important; 
+}
+
+.carousel-indicators .active {
+  background-color: darkblue !important; 
+  transform: scale(1.2) !important;      
+}
+.carousel-indicators button:hover {
+  background-color: #3399ff !important;
+}
+
+.accordion-button {
+  font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #0d6efd;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.accordion-item {
+  border-radius: 8px;
+  margin-bottom: 15px;
+  overflow: hidden;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+input:focus,
+textarea:focus {
+  box-shadow: none !important;
+  border-color: #0d6efd;
+}
+
+button.btn-primary {
+  transition: 0.3s;
+}
+
+button.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+.social-icon {
+  background-color: #e1e8ee;
+  color: #1757b8; /* info color */
+  padding: 7px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.social-icon:hover {
+  color: white !important;
+  background-color: blue !important;
+  transform: scale(1.1);
 }
