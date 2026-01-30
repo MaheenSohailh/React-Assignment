@@ -30,7 +30,7 @@ function Features(){
      <>
      <section>
       <div className="container pb-5 mt-5" id="features">
-
+        
 <div>
             <div className="text-center scroll">
         <h1 className="text-primary-emphasis">Features</h1>

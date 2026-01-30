@@ -35,28 +35,68 @@ function Gallery() {
   <div className="carousel-inner mb-5">
 
     <div className="carousel-item active">
-      <img src={gallery1} width={200} />
-      <img src={gallery2} width={200} />
-      <img src={gallery3} width={200} />
-      <img src={gallery4} width={200} />
-      <img src={gallery5} width={200} />
-      <img src={gallery6} width={200} />
+      <img src={gallery1} className="me-2" width={200} />
+      <img src={gallery2} className="me-2" width={200} />
+      <img src={gallery3} className="me-2" width={200} />
+      <img src={gallery4} className="me-2" width={200} />
+      <img src={gallery5} className="me-2" width={200} />
+      <img src={gallery6} className="me-2" width={200} />
     </div>
 
     <div className="carousel-item">
-      <img src={gallery7} width={200} />
-      <img src={gallery8} width={200} />
-      <img src={gallery9} width={200} />
-      <img src={gallery10} width={200} />
-      <img src={gallery11} width={200} />
-      <img src={gallery12} width={200} />
+      <img src={gallery7} className="me-2" width={200} />
+      <img src={gallery8} className="me-2" width={200} />
+      <img src={gallery9} className="me-2" width={200} />
+      <img src={gallery10} className="me-2" width={200} />
+      <img src={gallery11} className="me-2" width={200} />
+      <img src={gallery12} className="me-2" width={200} />
     </div>
+
+        <div className="carousel-item">
+      <img src={gallery7} className="me-2" width={200} />
+      <img src={gallery5} className="me-2" width={200} />
+      <img src={gallery10} className="me-2" width={200} />
+      <img src={gallery3} className="me-2" width={200} />
+      <img src={gallery9} className="me-2" width={200} />
+      <img src={gallery1} className="me-2" width={200} />
+    </div>
+
+        <div className="carousel-item">
+      <img src={gallery8} className="me-2" width={200} />
+      <img src={gallery12} className="me-2" width={200} />
+      <img src={gallery4} className="me-2" width={200} />
+      <img src={gallery6} className="me-2" width={200} />
+      <img src={gallery12} className="me-2" width={200} />
+      <img src={gallery2} className="me-2" width={200} />
+    </div>
+
+        <div className="carousel-item">
+      <img src={gallery1} className="me-2" width={200} />
+      <img src={gallery2} className="me-2" width={200} />
+      <img src={gallery3} className="me-2" width={200} />
+      <img src={gallery4} className="me-2" width={200} />
+      <img src={gallery5} className="me-2" width={200} />
+      <img src={gallery6} className="me-2" width={200} />
+    </div>
+
+        <div className="carousel-item">
+      <img src={gallery7} className="me-2" width={200} />
+      <img src={gallery8} className="me-2" width={200} />
+      <img src={gallery9} className="me-2" width={200} />
+      <img src={gallery10} className="me-2" width={200} />
+      <img src={gallery11} className="me-2" width={200} />
+      <img src={gallery12} className="me-2" width={200} />
+    </div>    
 
   </div>
 
   <div className="carousel-indicators mt-5">
     <button data-bs-target="#galleryCarousel" data-bs-slide-to="0" className="active"></button>
     <button data-bs-target="#galleryCarousel" data-bs-slide-to="1"></button>
+    <button data-bs-target="#galleryCarousel" data-bs-slide-to="2"></button>
+    <button data-bs-target="#galleryCarousel" data-bs-slide-to="3"></button>
+    <button data-bs-target="#galleryCarousel" data-bs-slide-to="4"></button>
+    <button data-bs-target="#galleryCarousel" data-bs-slide-to="5"></button>
   </div>
 </div>
 

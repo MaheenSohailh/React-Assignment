@@ -36,7 +36,7 @@ function Page4(){
         <h3 className="card-title text-info">01</h3>
         <h4 className="card-title pb-2 text-primary-emphasis">Sign Up</h4>
         <p className="card-text">Ulamco laboris nisi ut aliquip ex ea commodo consequat. Et consectetur ducimus vero placeat</p>
-         <a href="/details" className="stretched-link"></a>
+         <a href="/" className="stretched-link"></a>
       </div>
     </div>
   </div>
@@ -46,7 +46,7 @@ function Page4(){
        <h3 className="card-title text-info">02</h3>
         <h4 className="card-title pb-2 text-primary-emphasis">Repellat Nihil</h4>
         <p className="card-text">Dolorem est fugiat occaecati voluptate velit esse. Dicta veritatis dolor quod et vel dire leno para dest</p>
-            <a href="/details" className="stretched-link"></a>
+            <a href="/" className="stretched-link"></a>
       </div>
     </div>
   </div>
@@ -56,7 +56,7 @@ function Page4(){
        <h3 className="card-title text-info">03</h3>
         <h4 className="card-title pb-2 text-primary-emphasis">Ad ad velit qui</h4>
         <p className="card-text">Molestiae officiis omnis illo asperiores. Aut doloribus vitae sunt debitis quo vel nam quis</p>
-            <a href="/details" className="stretched-link"></a>
+            <a href="/" className="stretched-link"></a>
       </div>
     </div>
   </div>

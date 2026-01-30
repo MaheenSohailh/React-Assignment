@@ -3,8 +3,8 @@ import img1 from "../assets/img1.png";
 import img2 from "../assets/img2.png";
 import img3 from "../assets/img3.png";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faSun, faCalendarDays } from '@fortawesome/free-regular-svg-icons';
-import { faGripLines  } from '@fortawesome/free-solid-svg-icons';
+import { faPaperPlane } from '@fortawesome/free-regular-svg-icons';
+import { faBoxOpen, faJetFighterUp  } from '@fortawesome/free-solid-svg-icons';
 
 function Pricing() {
   return (
@@ -16,38 +16,58 @@ function Pricing() {
     <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
   </div>
 
-        <div className="row row-cols-1 row-cols-md-3 mt-5">
+   <div className="row row-cols-1 row-cols-md-3 g-0 mt-5 zoom2">
      <div className="col">
-    <div className="card scroll px-2 py-2 rounded-4 border-0">
-      <img src={img1} class="card-img-top" alt="img1" height={220} ></img>
-       <div className="card-icon fs-3 text-center"><FontAwesomeIcon icon={faGripLines} className="rounded-circle p-3 text-info"  style={{backgroundColor: "#e1e8ee"}} /></div>
+    <div className="card px-2 py-4 mt-4 rounded-4 border-0 text-center">
+       <h4>Free Plan</h4>
+       <div className="card-icon fs-2 mt-3 text-center"><FontAwesomeIcon icon={faBoxOpen} className="rounded-circle p-3 text-white bg-primary"  style={{backgroundColor: "#e1e8ee"}} /></div>
       <div className="card-body">
-        <h4 className="card-title pb-2 text-primary-emphasis text-center">Explore Your Team</h4>
-        <p className="card-text">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor ut labore et dolore magna aliqua.
-           Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-      </div>
+        <p className="text-secondary"><b className="fs-1 text-primary"><sup>$</sup>0</b>/ month</p>
+        <ul className="lh-lg">
+          <li className="d-flex align-items-start gap-2"><span className="text-success fw-bolder">&#10003;</span> Quam adipiscing vitae proin</li>
+          <li className="d-flex align-items-start gap-2"><span className="text-success fw-bolder">&#10003;</span> Nec feugiat nisl pretium</li>
+          <li className="d-flex align-items-start gap-2"><span className="text-success fw-bolder">&#10003;</span> Nulla at volutpat diam uteera</li>
+          <li className="d-flex align-items-start gap-2 text-secondary">&#10007; <span className="text-decoration-line-through">Pharetra massa massa ultricies </span></li>
+          <li className="d-flex align-items-start gap-2 text-secondary">&#10007; <span className="text-decoration-line-through">Massa ultricies mi quis hendrerit</span></li>
+        </ul>
+        <a href="#" className="btn btn-outline-secondary rounded-pill px-4 fs-5 pricing-btn my-2">Buy Now</a>
+
+  </div>
+    </div>
+  </div>
+    <div className="col ">
+    <div className="card px-3 py-5 rounded-4 text-center border border-5 border-primary">
+        <h4>Business Plan</h4>
+      <div className="card-icon fs-2 mt-3 text-center"><FontAwesomeIcon icon={faJetFighterUp} className="rounded-circle p-3 text-white bg-primary"  style={{backgroundColor: "#e1e8ee"}} /></div>
+      <div className="card-body">
+        <p className="text-secondary"><b className="fs-1 text-primary"><sup>$</sup>29</b>/ month</p>
+        <ul className="lh-lg">
+          <li className="d-flex align-items-start gap-2"><span className="text-success fw-bolder">&#10003;</span> Quam adipiscing vitae proin</li>
+          <li className="d-flex align-items-start gap-2"><span className="text-success fw-bolder">&#10003;</span> Nec feugiat nisl pretium</li>
+          <li className="d-flex align-items-start gap-2"><span className="text-success fw-bolder">&#10003;</span> Nulla at volutpat diam uteera</li>
+          <li className="d-flex align-items-start gap-2"><span className="text-success fw-bolder">&#10003;</span> Pharetra massa massa ultricies</li>
+          <li className="d-flex align-items-start gap-2"><span className="text-success fw-bolder">&#10003;</span> Massa ultricies mi quis hendrerit</li>
+        </ul>
+        <a href="#" className="btn btn-outline-secondary rounded-pill px-4 fs-5 pricing-btn my-2">Buy Now</a>
+
+     </div>
     </div>
   </div>
     <div className="col">
-    <div className="card scroll px-3 py-2 rounded-4 border-0 ">
-            <img src={img2} class="card-img-top" alt="img2" height={220} ></img>
-      <div className="card-icon fs-3 text-center"><FontAwesomeIcon icon={faSun} className="rounded-circle p-3 text-info"  style={{backgroundColor: "#e1e8ee"}} /></div>
+    <div className="card px-3 py-4 mt-4 rounded-4 border-0 text-center">
+        <h4>Developer Plan</h4>
+      <div className="card-icon fs-2 mt-3 text-center"><FontAwesomeIcon icon={faPaperPlane } className="rounded-circle p-3 text-white bg-primary"  style={{backgroundColor: "#e1e8ee"}} /></div>
       <div className="card-body">
-        <h4 className="card-title pb-2 text-primary-emphasis text-center">Digital Whiteboard</h4>
-        <p className="card-text">Sed ut perspiciatis unde omnis iste natus error sit voluptatem doloremque laudantium, totam rem aperiam,
-           eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
-      </div>
-    </div>
-  </div>
-    <div className="col">
-    <div className="card scroll px-3 py-2 rounded-4 border-0">
-            <img src={img3} class="card-img-top" alt="img3" height={220} ></img>
-      <div className="card-icon fs-3 text-center"><FontAwesomeIcon icon={faCalendarDays } className="rounded-circle p-3 text-info"  style={{backgroundColor: "#e1e8ee"}} /></div>
-      <div className="card-body">
-        <h4 className="card-title pb-2 text-primary-emphasis text-center">Design To Development</h4>
-        <p className="card-text">Nemo enim ipsam voluptatem quia voluptas sit aut odit aut fugit, sed quia magni
-           dolores eos qui ratione voluptatem sequi nesciunt Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet.</p>
-      </div>
+        <p className="text-secondary"><b className="fs-1 text-primary"><sup>$</sup>49</b>/ month</p>
+        <ul className="lh-lg">
+          <li className="d-flex align-items-start gap-2"><span className="text-success fw-bolder">&#10003;</span> Quam adipiscing vitae proin</li>
+          <li className="d-flex align-items-start gap-2"><span className="text-success fw-bolder">&#10003;</span> Nec feugiat nisl pretium</li>
+          <li className="d-flex align-items-start gap-2"><span className="text-success fw-bolder">&#10003;</span> Nulla at volutpat diam uteera</li>
+          <li className="d-flex align-items-start gap-2"><span className="text-success fw-bolder">&#10003;</span> Pharetra massa massa ultricies</li>
+          <li className="d-flex align-items-start gap-2"><span className="text-success fw-bolder">&#10003;</span> Massa ultricies mi quis hendrerit</li>
+        </ul>
+       <a href="#" className="btn btn-outline-secondary rounded-pill px-4 fs-5 pricing-btn my-2">Buy Now</a>
+</div>
     </div>
   </div>
 </div>

@@ -23,19 +23,14 @@ section.hero-section {
 
 
 .carousel-indicators button {
-  width: 15px !important;       
-  height: 15px !important;
+  width: 12px !important;       
+  height: 12px !important;
   border-radius: 50% !important;
-  background-color: blue !important;  
-  border: 1px solid white !important; 
+  border: 1px solid blue!important; 
 }
 
 .carousel-indicators .active {
   background-color: darkblue !important; 
-  transform: scale(1.2) !important;      
-}
-.carousel-indicators button:hover {
-  background-color: #3399ff !important;
 }
 
 .accordion-button {
@@ -49,8 +44,14 @@ section.hero-section {
 
 .accordion-item {
   border-radius: 8px;
-  margin-bottom: 15px;
+  margin-bottom: 29px;
   overflow: hidden;
+  border: 1px solid  gainsboro !important;
+
+}
+.accordion-button:hover{
+  color: rgb(24, 77, 175) !important;
+  transition: 0.9s ease;
 }
 
 
@@ -70,7 +71,7 @@ button.btn-primary:hover {
 
 .social-icon {
   background-color: #e1e8ee;
-  color: #1757b8; /* info color */
+  color: #1757b8;
   padding: 7px;
   border-radius: 50%;
   font-size: 1.2rem;
@@ -78,8 +79,45 @@ button.btn-primary:hover {
   cursor: pointer;
 }
 
-.social-icon:hover {
+.social-icon:hover{
   color: white !important;
   background-color: blue !important;
+  transform: scale(1.1);
+}
+
+.pricing-btn:hover{
+  background-color: #0d6efd !important; 
+  color: #fff !important;              
+  border-color: #0d6efd !important;
+}
+
+
+.contact:hover .cont-icon {
+  background-color: #268ce0 !important;
+  color: white !important;
+  transition: 0.8s ease;
+}
+
+
+.scroll-top {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 45px;
+  height: 45px;
+  background: #0d6efd;
+  color: #fff;
+  border-radius: 14%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 999;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.scroll-top:hover {
   transform: scale(1.1);
 }
